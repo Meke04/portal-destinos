@@ -1,0 +1,47 @@
+.body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 20vh;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    gap: 2rem;
+}
+.CardDisplay {
+    display: flex;
+    gap: 4rem;
+}
+.Card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 auto;
+    max-width: 300px;
+}
+.Card p {
+    text-align: center;
+}
+.frase {
+    display: flex;
+    align-items: center;
+    background-color: #E8EBEA;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+}
+.frase a {
+    width: fit-content;
+    display: block;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #004C4B;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    
+}
+.link {
+    padding-left: 2rem;
+    padding-right: 2rem;
+}

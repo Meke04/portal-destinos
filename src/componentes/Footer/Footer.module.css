@@ -1,0 +1,56 @@
+.conteiner {
+    display: flex;
+    flex-direction: column;
+}
+.Footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    width: 100%;
+    background-color: #004C4B;
+    padding-right: 40px;
+    padding-left: 40px;
+}
+.Direitos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    width: 100%;
+    background-color: #003534;
+    color: white;
+}
+
+.CardFooter {
+    max-width: 250px;
+}
+.CardFooter p {
+    max-width: 250px;
+    color: white;
+    padding: 3px;
+}
+.CardFooter h1 {
+    color: white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.Logo {
+    display: flex;
+}
+.Logo h1 {
+    color: white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.link {
+    display: flex;
+    flex-direction: column;
+}
+.link a {
+    color: white;
+    text-decoration: none;
+    padding: 3px;
+}
+.redes {
+    display: flex;
+    align-items: center;
+}
